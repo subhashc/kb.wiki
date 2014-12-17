@@ -3,7 +3,7 @@
 ##Project Atomic 
 RedHat is to create a lightweight OS began for Docker container project 
 * http://www.projectatomic.io/ 
-###Concept 
+ Concept 
 Provides solutions to quickly deploy a container of application. 
 Currently the use possible, RHEL and fedora  CentOS version
  
