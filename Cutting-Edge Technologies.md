@@ -1,4 +1,4 @@
-## Cutting-Edge Technologies
+### Open Source Technologies
 
 ##Project Atomic 
 RedHat is to create a lightweight OS began for Docker container project 
