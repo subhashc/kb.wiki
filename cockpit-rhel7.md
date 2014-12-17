@@ -1,5 +1,6 @@
 ## Cockpit Howto-Install Cockpit on RHEL 7.0
 
+http://cockpit-project.org/
 
 Cockpit is developed by Red Hat browser server management tool, the advantage is no intermediate layer, and can manage a variety of services
 
@@ -55,9 +56,14 @@ Download  glib2  from Redhat official repo
 
 ### Reference:-
  * http://files.cockpit-project.org/guide/latest/guide.html
+ * https://github.com/cockpit-project/cockpit/blob/master/HACKING.md
 
 ###Subscribing here if you're going to be building the cutting edge cockpit:- 
  * https://lists.fedorahosted.org/mailman/listinfo/cockpit-devel 
 
 ###For quick support:-
 join  on IRC at #cockpit on FreeNode.
+
+
+### Friendly Support reach me @
+    Email: subhash.software@gmail.com
