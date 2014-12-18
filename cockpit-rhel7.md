@@ -27,7 +27,7 @@ Download  glib2  from Redhat official repo
 
 * ` rpm -Uvh glib-networking-2.40.0-1.el7.x86_64.rpm glib2-2.40.0-4.el7.x86_64.rpm glib2-devel-2.40.0-4.el7.x86_64.rpm `
 
-* ` yum  install git rpm-build yum-utils make openssl libssh-devel libssh-0.6.3-1 libssh2-1.4.3-8 libssh-devel-0.6.3-1 `
+* ` yum  install git rpm-build yum-utils make openssl libssh-devel libssh-0.6.3-1 libssh-devel-0.6.3-1 `
 
 * ` git clone https://github.com/cockpit-project/cockpit.git `
 
