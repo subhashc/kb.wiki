@@ -37,7 +37,7 @@ Download  glib2  from Redhat official repo
 
 ## Step # 2
  * `cd cockpit `
- * `srpm=$(./make-srpm)`
+ * `srpm=$(tools/make-srpm)`
  * `yum-builddep $srpm`
  * `mkdir build`
  * `cd build`
