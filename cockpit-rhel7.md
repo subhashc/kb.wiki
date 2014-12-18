@@ -21,31 +21,33 @@ You can monitor and administer several servers at the same time. Just add them w
 Enable the distro Repo's for dependencies 
 
 
-* rpm -ivh https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm
+* ` rpm -ivh https://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm `
 
 Download  glib2  from Redhat official repo
 
-* rpm -Uvh glib-networking-2.40.0-1.el7.x86_64.rpm glib2-2.40.0-4.el7.x86_64.rpm glib2-devel-2.40.0-4.el7.x86_64.rpm 
-* yum  install git rpm-build yum-utils make openssl libssh-devel libssh-0.6.3-1 libssh2-1.4.3-8 libssh-devel-0.6.3-1
-* git clone https://github.com/cockpit-project/cockpit.git
+* ` rpm -Uvh glib-networking-2.40.0-1.el7.x86_64.rpm glib2-2.40.0-4.el7.x86_64.rpm glib2-devel-2.40.0-4.el7.x86_64.rpm `
 
-* yum install trickle nbd-server npm python-libguestfs qemu mock qemu-kvm python curl libvirt-client libvirtd qemu-nbd krb5-workstation krb5-server
+* ` yum  install git rpm-build yum-utils make openssl libssh-devel libssh-0.6.3-1 libssh2-1.4.3-8 libssh-devel-0.6.3-1 `
 
-* npm install phantomjs
+* ` git clone https://github.com/cockpit-project/cockpit.git `
+
+* ` yum install trickle nbd-server npm python-libguestfs qemu mock qemu-kvm python curl libvirt-client libvirtd qemu-nbd krb5-workstation krb5-server `
+
+* `npm install phantomjs `
 
 ## Step # 2
- * cd cockpit
- * srpm=$(./make-srpm)
- * yum-builddep $srpm
- * mkdir build
- * cd build
- * ../autogen.sh --prefix=/usr --enable-maintainer-mode --enable-debug
- * make && make install
- * cp ../src/bridge/cockpit.pam.insecure /etc/pam.d/cockpit
- * sh -c "cat ../src/bridge/sshd-reauthorize.pam >> /etc/pam.d/sshd"
- * systemctl enable cockpit.socket
- * systemctl start cockpit.service
- * Point your browser to https://IP:9090
+ * `cd cockpit `
+ * `srpm=$(./make-srpm)`
+ * `yum-builddep $srpm`
+ * `mkdir build`
+ * `cd build`
+ * `../autogen.sh --prefix=/usr --enable-maintainer-mode --enable-debug`
+ * `make && make install`
+ * `cp ../src/bridge/cockpit.pam.insecure /etc/pam.d/cockpit`
+ * `sh -c "cat ../src/bridge/sshd-reauthorize.pam >> /etc/pam.d/sshd"`
+ * `systemctl enable cockpit.socket`
+ * `systemctl start cockpit.service`
+ * `Point your browser to https://IP:9090 `
          Login as root
 ![](http://www.image-maps.com/m/private/0/eipilo6ut8u29las7dp6cht093_cockpit-homepage.png)
 
