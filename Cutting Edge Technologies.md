@@ -33,3 +33,12 @@ Useful ref: https://github.com/openshift/geard/blob/master/docs/linking.md
 * http://Cockpit-project.Org/ 
 Cockpit is a server manager that makes it easy to administer your GNU/Linux servers via a web browser.
 Cockpit, (such as create, start, stop, and delete) container management, in addition to user management, multi-server management also possible.
+
+
+###Container Cluster Management
+* http://kubernetes.io/
+__"Manage a cluster of Linux containers as a single system to accelerate Dev and simplify Ops with Kubernetes by Google"__
+
+Docker containers are great for development. But managing an environment crawling with containers can present its difficulties. It requires special attention to matching containers with their resources and scheduling within a cluster for handling failures. Since Kubernetes was announced as an open source project at Dockercon 2014, it has been one of the most talked about projects within the Docker community. Kubernetes promises to give users the capability to automate the management of their containers.
+
+
