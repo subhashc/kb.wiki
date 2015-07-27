@@ -13,6 +13,18 @@ Jumping between the terminal and the web tool is no problem. A service started v
 ### Multi-server
 You can monitor and administer several servers at the same time. Just add them with a single click and your machines will look after its buddies.
 
+### Cockpit and Docker Support
+Cockpit also makes it easy to monitor and administer Docker containers running on Cockpit-managed servers such as Project Atomic hosts.
+
+   *  Monitor resources consumed by containers
+   *  Adjust resources available to containers
+   *  Resource limits enforced by the CGroup subsystem in the Linux kernel
+        * Adjust CPU shares
+        * Assign memory limits
+        * More CGroup policy controls to come Stop, Start, Delete and Commit container instances
+         Run and Delete container images
+
+
 ![](https://raw.githubusercontent.com/cockpit-project/cockpit/master/doc/cockpit-transport.png)
 
 
@@ -50,6 +62,9 @@ Download  glib2  from Redhat official repo
  * `Point your browser to https://IP:9090 `
          Login as root
 ![](http://www.image-maps.com/m/private/0/eipilo6ut8u29las7dp6cht093_cockpit-homepage.png)
+
+### Cockpit and Docker Monitor Interface 
+![](http://www.image-maps.com/m/private/0/v4u82dn78ru9dfr2hjsvne6481_docker-container.png)
 
 ### If you are facing any issues follow the logs
 1. Check user authentication - /var/log/secure
